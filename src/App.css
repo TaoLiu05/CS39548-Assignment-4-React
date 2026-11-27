@@ -1,0 +1,99 @@
+/* The screen itself */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #F4EBDD;;
+}
+
+/* The main content */
+.app h1{
+  color: #514638;
+  margin-bottom: 1.5rem;
+}
+
+/* The buttons */
+.app button{
+  margin: 10px;
+  border:none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  color:white;
+  font-size: 18px;
+  cursor: pointer;
+  background-color:#A3A878;
+
+  transition: background-color 0.3s ease;
+  font-weight:bold;
+}
+
+/* Statistics view */
+.statistics {
+  padding: 21px;
+  background-color: #E8DDCC;
+  border-radius:12px;
+  margin-top:32px;
+  text-align:left;
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+  color:#514638;
+  font-size:18px;
+  margin: 12px 0;
+}
+
+.statistics > div:not(.total){
+  text-align: center;
+}
+
+/* Total */
+.total {
+  color: #514638;
+  padding-top: 14px;
+  margin-top: 20px;
+  border-top: 3px solid #C49A6C;
+  font-weight:bold;
+}
+
+/* grid-column 1/-1 tells the total to take up the entire
+width of the grid. */
+
+.statistics .total {
+  grid-column: 1/-1;
+  text-align: center;
+}
+
+/* Data colors */
+.productive {
+  color:#A3A878;
+  font-weight:bold;
+}
+
+.average {
+  color:#C49A6C;
+  font-weight:bold;
+}
+
+.unproductive {
+  color:#B77965;
+  font-weight:bold;
+}
+
+@media (max-width: 600px){
+  .statistics{
+    grid-template-columns: 1fr;
+  }
+}
+
+.empty {
+  padding: 19px;
+  background-color: #E8DDCC;
+  border-radius: 12px;
+  color:#514638;
+  font-size:18px;
+  text-align:center;
+  margin-top: 32px;;
+  font-weight:bold;
+}
+
