@@ -3,7 +3,7 @@
 //Uses props.handleClick as its onClick event handler
 const Button = (props) => {
     return (
-        <button onClick={props.handleClick}>
+        <button onClick={props.handleClick} className={props.className}>
             {props.text}
         </button>
     );

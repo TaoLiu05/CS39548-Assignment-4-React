@@ -1,11 +1,19 @@
-/* The screen itself */
+body{
+  background-color: #F4EBDD;
+  margin:0;
+  min-height: 100vh;
+  min-width: 320px;
+}
+
+ The screen itself */
 #root {
-  max-width: 1280px;
   margin: 0 auto;
+  width: 100%;
   padding: 2rem;
   text-align: center;
-  background-color: #F4EBDD;;
+  box-sizing:border-box;
 }
+
 
 /* The main content */
 .app h1{
@@ -22,10 +30,58 @@
   color:white;
   font-size: 18px;
   cursor: pointer;
-  background-color:#A3A878;
-
   transition: background-color 0.3s ease;
   font-weight:bold;
+}
+
+.rating-container{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.rating-container button {
+  width:170px;
+}
+
+
+.productive-button{
+  background-color: #A3A878;
+}
+
+.productive-button:hover {
+  background-color: #939d3d;
+}
+
+.average-button {
+  background-color: #C49A6C;
+}
+
+.average-button:hover {
+  background-color: #b68e64;
+}
+
+.unproductive-button {
+  background-color:#B77965 ;
+}
+
+.unproductive-button:hover {
+  background-color:#ab715e ;
+}
+
+/* reset button */
+
+.reset-container{
+  text-align: center;
+  margin-top: 12px;
+}
+.reset-button{
+  background-color:#8C8175;
+}
+
+.reset-button:hover{
+  background-color: #6F655B;
 }
 
 /* Statistics view */
@@ -33,14 +89,15 @@
   padding: 21px;
   background-color: #E8DDCC;
   border-radius:12px;
-  margin-top:32px;
   text-align:left;
   display:grid;
   grid-template-columns: repeat(3,1fr);
   gap: 17px;
   color:#514638;
   font-size:18px;
-  margin: 12px 0;
+  max-width:900px;
+  margin: 32px auto 0;
+  box-sizing:border-box;
 }
 
 .statistics > div:not(.total){
@@ -95,5 +152,7 @@ width of the grid. */
   text-align:center;
   margin-top: 32px;;
   font-weight:bold;
+  max-width: 400px;
+  margin: 32px auto 0;
 }
 

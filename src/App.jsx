@@ -28,6 +28,13 @@ const App = () => {
     setBad(bad + 1)
   }
 
+  // function to reset data
+  const resetStatistics = () => {
+    setGood(0);
+    setNeutral(0);
+    setBad(0);
+  }
+
   // Check if no button have been clicked yet and if so, return a message. 
   let statistics;
 
@@ -43,11 +50,20 @@ const App = () => {
     <main className='app'>
       <h1>Study Session Tracker</h1>
 
+
       {/* Create buttons for productive, average, and unproductive */}
-        <Button text="Productive" handleClick={addGood}></Button>
-        <Button text="Average" handleClick={addNeutral} ></Button>
-        <Button text="Unproductive" handleClick={addBad} ></Button>
-    
+
+      <div className='rating-container'>
+        <Button text="Productive" handleClick={addGood}className="productive-button"></Button>
+        <Button text="Average" handleClick={addNeutral} className="average-button" ></Button>
+        <Button text="Unproductive" handleClick={addBad} className="unproductive-button" ></Button>
+      </div>
+
+      {/* Create button for resetting the data */}
+      <div className='reset-container'>
+        <Button text="Reset" handleClick={resetStatistics} className="reset-button"></Button>
+      </div>
+
       {/* Display the statistic */}
       {statistics}
 
