@@ -1,3 +1,4 @@
+/*background */
 body{
   background-color: #F4EBDD;
   margin:0;
@@ -5,7 +6,6 @@ body{
   min-width: 320px;
 }
 
- The screen itself */
 #root {
   margin: 0 auto;
   width: 100%;
@@ -113,9 +113,18 @@ body{
   font-weight:bold;
 }
 
-/* grid-column 1/-1 tells the total to take up the entire
-width of the grid. */
+.productivity{
+  color:#514638;
+  font-weight:bold;
+}
 
+/* Note: grid-column 1/-1 tells the total and productivity 
+rate to take up the entire width of the grid. */
+
+.statistics .productivity{
+  grid-column: 1/-1;
+  text-align: center;
+}
 .statistics .total {
   grid-column: 1/-1;
   text-align: center;
@@ -137,12 +146,14 @@ width of the grid. */
   font-weight:bold;
 }
 
+/* mobile screen view */
 @media (max-width: 600px){
   .statistics{
     grid-template-columns: 1fr;
   }
 }
 
+/* Empty message and display */
 .empty {
   padding: 19px;
   background-color: #E8DDCC;
@@ -154,5 +165,67 @@ width of the grid. */
   font-weight:bold;
   max-width: 400px;
   margin: 32px auto 0;
+}
+
+/* Feedback chart (bar chart) */
+.feedback-chart {
+  background-color: #E8DDCC;
+  border-radius: 13px;
+  max-width:900px;
+  margin:32px auto 0;
+  box-sizing: border-box;
+  padding: 23px;
+}
+
+.chart-row{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-bottom: 16px;
+}
+
+.chart-row p{
+  width: 130px;
+  margin:0;
+}
+
+/* Note: last child make it so it targets the final paragraph in each chart row */
+.chart-row p:last-child{
+  width: 20px;
+  margin:0;
+  font-weight:bold;
+  text-align:right;
+  color:#514638;
+}
+
+.bar-container {
+  background-color: #FFFAF2; 
+  flex:1;
+  height: 18px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar{
+  border-radius:10px;
+  height:100%;
+  transition:width 0.4s ease;
+}
+
+.bar-name{
+  font-weight:bold;
+  color:#514638;
+}
+
+.productive-bar {
+  background-color:#A3A878;
+}
+
+.average-bar {
+  background-color:#C49A6C;
+}
+
+.unproductive-bar {
+  background-color:#B77965;
 }
 

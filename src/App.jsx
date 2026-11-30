@@ -2,9 +2,9 @@ import { useState } from 'react'
 
 import Button from "./Components/Button"
 import Statistics from './Components/Statistics';
+import FeedbackChart from './Components/FeedbackChart';
 
 import './App.css'
-
 
 const App = () => {
 
@@ -37,12 +37,14 @@ const App = () => {
 
   // Check if no button have been clicked yet and if so, return a message. 
   let statistics;
+  let feedbackChart;
 
   if (good + neutral + bad === 0){
     statistics = <p className='empty'>No data collected yet</p>
   }
   else{
     statistics =<Statistics good={good} neutral={neutral} bad={bad} />
+    feedbackChart=<FeedbackChart good={good} neutral={neutral} bad={bad}/>
   }
 
   return (
@@ -64,8 +66,9 @@ const App = () => {
         <Button text="Reset" handleClick={resetStatistics} className="reset-button"></Button>
       </div>
 
-      {/* Display the statistic */}
+      {/* render the statistic and feedbackChart */}
       {statistics}
+      {feedbackChart}
 
     </main>
 
