@@ -16,9 +16,15 @@ body{
 
 
 /* The main content */
-.app h1{
+.app h1 {
   color: #514638;
   margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+h3{
+  color:#85745e;
+  margin-bottom:1.5rem;
 }
 
 /* The buttons */
@@ -151,6 +157,12 @@ rate to take up the entire width of the grid. */
   .statistics{
     grid-template-columns: 1fr;
   }
+
+  .rating-container{
+    flex-direction: column;
+    align-items:center;
+  }
+
 }
 
 /* Empty message and display */

@@ -1,4 +1,3 @@
-
 //Accept props 
 //Display the bar chart
 const FeedbackChart = (props) => {

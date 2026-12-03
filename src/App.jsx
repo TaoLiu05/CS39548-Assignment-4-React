@@ -51,6 +51,7 @@ const App = () => {
   
     <main className='app'>
       <h1>Study Session Tracker</h1>
+      <h3>How did your study session go?</h3>
 
 
       {/* Create buttons for productive, average, and unproductive */}
